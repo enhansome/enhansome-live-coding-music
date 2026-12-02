@@ -15,11 +15,11 @@
             "id": 4228314,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T09:23:56Z",
-            "open_issues": 1140,
+            "last_commit": "2026-12-02T14:32:21Z",
+            "open_issues": 1136,
             "owner": "supercollider",
             "repo": "supercollider",
-            "stars": 6865,
+            "stars": 6870,
             "topics": [
               "algorithmic-composition",
               "audio",
@@ -52,11 +52,11 @@
             "id": 9746477,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T08:30:06Z",
-            "open_issues": 46,
+            "last_commit": "2026-12-01T23:09:30Z",
+            "open_issues": 47,
             "owner": "sonic-pi-net",
             "repo": "sonic-pi",
-            "stars": 12306,
+            "stars": 12308,
             "topics": [
               "art",
               "audio",
@@ -140,7 +140,7 @@
             "open_issues": 6,
             "owner": "alda-lang",
             "repo": "alda",
-            "stars": 5969,
+            "stars": 5971,
             "topics": [
               "alda",
               "hacktoberfest",
@@ -186,7 +186,7 @@
             "id": 1286914,
             "language": "C",
             "license": null,
-            "last_commit": "2026-11-30T23:45:18Z",
+            "last_commit": "2026-12-02T06:40:50Z",
             "open_issues": 19,
             "owner": "digego",
             "repo": "extempore",
@@ -232,7 +232,7 @@
             "open_issues": 40,
             "owner": "hundredrabbits",
             "repo": "Orca",
-            "stars": 5155,
+            "stars": 5156,
             "topics": [
               "esoteric-language",
               "livecoding",
@@ -411,7 +411,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:36:24.754Z",
+    "last_updated": "2026-12-02T16:26:41.358Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Live Coding Music frameworks, libraries and software.",
